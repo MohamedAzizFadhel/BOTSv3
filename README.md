@@ -4,7 +4,7 @@ My investigation and analysis of Splunk's Boss of the SOC v3 dataset, documentin
 
 ## What This Is
 
-A comprehensive security investigation covering 300+ questions across two series (200 & 300), analyzing AWS security incidents, cryptocurrency mining, and an APT campaign by the Taedonggang adversary group.
+A security investigation of AWS incidents (200 series) and an APT campaign (300 series) in Splunk's public BOTSv3 training dataset
 
 ## Key Findings
 
